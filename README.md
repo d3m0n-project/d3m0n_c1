@@ -1,10 +1,14 @@
-# ![d3m0n](https://avatars.githubusercontent.com/u/136185636?s=40&u=76e3b4569d8be273bb0358ae3c71fcdf7c7b2d6b&v=4) d3m0n_c1
-
-<h3 align="center">The first open-source hacking phone.</h3>
+<div align="center">
+	<div style="display: flex; flex-direction: row; align-items: center; justify-content: center; gap: 12px;">
+	  <img height="75" src="https://github.com/d3m0n-project/.github/blob/main/icon.png?raw=true" alt="project_icon">
+	  <h1>d3m0n c1 (c) 2026 4re5 group</h1>
+	</div>
+	<p>
+		The first open-source hacking phone.
+	</p>
+</div>
 
 <p align="center">
-  <b>Developed by 4RE5 Group · © 2026</b>
-  <br><br>
   <img src="https://img.shields.io/badge/Project-Under%20Development-orange?style=for-the-badge">
   <img src="https://img.shields.io/badge/Hardware-User%20Privacy%20Focused-blue?style=for-the-badge">
   <img src="https://img.shields.io/badge/Software-Open%20Source-green?style=for-the-badge">
